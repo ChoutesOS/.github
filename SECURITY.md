@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Security fixes are delivered through the Choutes Project package repository. Keep your system up to date to receive them.
+Security fixes are delivered through the ChoutesOS package repository. Keep your system up to date to receive them.
 
 ## Reporting a vulnerability
 
@@ -19,6 +19,6 @@ We will acknowledge your report as soon as we can, keep you informed about progr
 
 ## Scope
 
-This policy covers Choutes Project-specific code, configuration, packaging, and infrastructure.
+This policy covers ChoutesOS-specific code, configuration, packaging, and infrastructure.
 
-Vulnerabilities in upstream software, such as Arch Linux packages, the Linux kernel, KDE Plasma, or Calamares, should be reported to the respective upstream projects. If a Choutes Project configuration makes an upstream issue easier to exploit, please report that to us as well.
+Vulnerabilities in upstream software, such as Arch Linux packages, the Linux kernel, KDE Plasma, or Calamares, should be reported to the respective upstream projects. If a ChoutesOS configuration makes an upstream issue easier to exploit, please report that to us as well.
