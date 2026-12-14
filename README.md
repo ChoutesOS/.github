@@ -1,11 +1,15 @@
 # .github
 
-The logo, the artwork, and the default community files of the ChoutesOS repositories.
+Shared files for every ChoutesOS repository.
 
-- `assets/`: the ChoutesOS banner, logo, the stick figure, and screenshots
-- `FUNDING.yml`: the Sponsor button of every repository
-- `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`: how the community works, how to report problems, and how to report security problems privately
+| Path | Contents |
+| --- | --- |
+| `assets/` | The ChoutesOS banner, logo, wordmark, mascot, and screenshots |
+| `CODE_OF_CONDUCT.md` | How the community works together |
+| `CONTRIBUTING.md` | How to report problems, suggest ideas, and help |
+| `SECURITY.md` | How to report security problems privately |
+| `FUNDING.yml` | The Sponsor button of every repository |
 
-Everything about ChoutesOS itself is on [choutes.com](https://choutes.com).
+More about ChoutesOS: [choutes.com](https://choutes.com) &nbsp;·&nbsp; [help.choutes.com](https://help.choutes.com)
 
 <sub>Developed by Choutes Project. The ChoutesOS name, logo, and artwork are not covered by the license of this repository.</sub>
