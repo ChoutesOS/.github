@@ -8,7 +8,7 @@ Security fixes are delivered through the ChoutesOS package repository. Keep your
 
 Do not post security vulnerabilities in public channels, issues, or pull requests.
 
-Join the [Choutes Project Discord server](https://discord.gg/nYdsKv7Fra) and send a direct message to a member of the Choutes Project team. Please include:
+E-mail [admin@choutes.com](mailto:admin@choutes.com), or join the [ChoutesOS Discord server](https://discord.gg/nYdsKv7Fra) and send a direct message to Wafiq, the developer of ChoutesOS. Please include:
 
 - A description of the vulnerability and its possible impact
 - The affected component and version
