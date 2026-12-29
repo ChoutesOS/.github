@@ -4,9 +4,9 @@ Thank you for your interest in ChoutesOS. By taking part in the project you agre
 
 ## Bug reports and suggestions
 
-Report bugs and suggest features or improvements in the [issue tracker](https://github.com/ChoutesOS/ChoutesOS/issues), with the [bug report](https://github.com/ChoutesOS/ChoutesOS/issues/new?template=bug_report.yml) or [suggestion](https://github.com/ChoutesOS/ChoutesOS/issues/new?template=suggestion.yml) form. Search the open issues first; if the problem is already there, add what you know to it.
+Report bugs and suggest features or improvements on the [ChoutesOS Discord server](https://discord.gg/nYdsKv7Fra), or open an issue in the repository the problem belongs to (the list is on the [ChoutesOS organization page](https://github.com/ChoutesOS)). Search the open issues first; if the problem is already there, add what you know to it.
 
-When you report a problem, describe what you did, what you expected, and what happened instead. Run `choutes-diag` in Konsole and attach the file `choutes-diag.txt` from your home folder; it lists the system, graphics, and driver details needed to look into the problem.
+When you report a problem, describe what you did, what you expected, and what happened instead. Run `choutes-diag` in Terminal and attach the file `choutes-diag.txt` from your home folder; it lists the system, graphics, and driver details needed to look into the problem.
 
 ## Questions and help
 
@@ -16,7 +16,7 @@ Report security vulnerabilities privately, as described in the [security policy]
 
 ## Changes to ChoutesOS
 
-The source repositories are maintained by Wafiq, the developer of ChoutesOS. If you would like to help with code, artwork, translations, or testing, introduce yourself on the [ChoutesOS Discord server](https://discord.gg/nYdsKv7Fra) and describe what you would like to work on. Wafiq gives access to the repositories that the work needs.
+I maintain the source repositories myself. If you would like to help with code, artwork, translations, or testing, introduce yourself on the [ChoutesOS Discord server](https://discord.gg/nYdsKv7Fra) and describe what you would like to work on, or open a pull request in the repository it belongs to.
 
 Do not share secrets, private keys, passwords, or access tokens, in any channel.
 
